@@ -42,7 +42,7 @@ function App() {
     fetchSearchIp();
   }, [searchIP]);
 
-  const apiKey = "at_zVhvNInMAQMKvABCbHD76zr4okoZT";
+  const apiKey = import.meta.env.VITE_REACT_APP_GEO_API_KEY || "";
 
   useEffect(() => {
     async function fetchIP() {
